@@ -1,0 +1,44 @@
+# Bit Manipulation in Java ⚡
+
+A collection of Java programs covering Bit Manipulation concepts, bitwise operators, basic bit operations, bit manipulation techniques, and advanced problem-solving approaches.
+
+## 📚 Topics Covered
+
+| Folder | Topic | Programs |
+|---|---|---:|
+| `01-Bitwise-Operators` | AND, OR, XOR, NOT, Left Shift, Right Shift | 7 |
+| `02-Basic-Bit-Operations` | Check, Set, Clear, Toggle and Count Bits | 8 |
+| `03-Bit-Manipulation-Techniques` | Rightmost Set Bit, Brian Kernighan's Algorithm, Reverse Bits | 8 |
+| `04-Array-Bit-Manipulation` | Single Number, Missing Number, XOR Problems | 7 |
+| `05-Advanced-Bit-Manipulation` | Bitmasking, Subsets, Hamming Distance, Gray Code | 7 |
+
+## 🔑 Important Concepts
+
+- Bitwise AND (`&`)
+- Bitwise OR (`|`)
+- Bitwise XOR (`^`)
+- Bitwise NOT (`~`)
+- Left Shift (`<<`)
+- Signed Right Shift (`>>`)
+- Unsigned Right Shift (`>>>`)
+- Setting, clearing and toggling bits
+- Counting set bits
+- Brian Kernighan's Algorithm
+- XOR-based problem solving
+- Bitmasking and subset generation
+
+## 🎯 Learning Objectives
+
+- Understand binary representation of integers.
+- Perform operations directly on individual bits.
+- Solve problems using bitwise operators.
+- Optimize solutions using bit manipulation techniques.
+- Apply bitmasking to arrays, subsets and other DSA problems.
+
+## 💻 Language
+
+Java
+
+## 🚀 Purpose
+
+This collection is part of my Java Programming Practice repository, created to strengthen programming fundamentals, problem-solving skills, and Data Structures and Algorithms concepts.
